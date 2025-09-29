@@ -1,9 +1,7 @@
-# Thrust-Curve
-
 #include <HX711.h>
 
-#define DOUT  26  // DT pin
-#define CLK   27  // SCK pin
+#define DOUT  4 // DT pin
+#define CLK   5  // SCK pin
 #define CALIBRATION_FACTOR 5775.0  // From your calibration (adjust as needed)
 #define SAMPLE_INTERVAL 10  // 100Hz (10ms interval)
 
