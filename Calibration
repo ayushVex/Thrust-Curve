@@ -1,6 +1,6 @@
 #include <HX711.h>
-#define DOUT  26
-#define CLK   27
+#define DOUT  4
+#define CLK   5
 HX711 scale;
 void setup() {
   Serial.begin(115200);
